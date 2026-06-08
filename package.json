@@ -1,0 +1,19 @@
+{
+  "name": "vocallabs-outreach-pipeline",
+  "version": "1.0.0",
+  "description": "Automated cold outreach pipeline: seed domain -> lookalike companies -> decision makers -> email resolution -> Brevo outreach.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js --demo",
+    "check": "node scripts/check-setup.js"
+  },
+  "keywords": ["outreach", "automation", "ocean", "prospeo", "brevo", "vocallabs", "subspace"],
+  "author": "Rewant Anand",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "xlsx": "^0.18.5"
+  }
+}
